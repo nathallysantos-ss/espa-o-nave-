@@ -1,5 +1,5 @@
 #definir as variaveis
-combustivel = 100
+combustivel = 110
 tripulantes = []
 
 #definir função
@@ -16,7 +16,7 @@ def viajar():
 
 def abastecer():
    global combustivel
-   combustivel = 100  
+   combustivel = 110  
    print("tanque cheio!") 
 
 def status_nave():
